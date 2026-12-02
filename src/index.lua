@@ -1,0 +1,2 @@
+-- indigo-craft — minimal Lua helper module
+-- Author: @citranovak13
